@@ -1,0 +1,32 @@
+# Core DeepSeek-OCR Dependencies
+torch==2.6.0
+torchvision==0.21.0
+transformers>=4.40.0
+vllm==0.8.5
+flash-attn==2.7.3
+
+# FastAPI and Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Image Processing
+opencv-python==4.8.1.78
+Pillow==10.1.0
+numpy==1.24.3
+
+# Additional Utilities
+pydantic==2.5.0
+python-json-logger==2.0.7
+aiofiles==23.2.1
+httpx==0.25.2
+
+# Development and Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0
+flake8==6.1.0
+
+# Optional: For PDF processing
+PyPDF2==3.0.1
+pdf2image==1.16.3
